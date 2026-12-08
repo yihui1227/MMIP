@@ -1,0 +1,126 @@
+{
+ "question": "那倒菜兩個人吃的話,一個人大概集卡。",
+ "answer": "2人份麻婆豆腐需要辣豆瓣醬20克，其他食材家裡都有。做法：1. 豆腐切丁，汆燙1分钟去豆味。2. 热油炒香蒜末与绞肉至变色。3. 加辣豆瓣酱炒出红油，加水、酱油与豆腐煮3分钟。4. 以太白粉水勾芡，撒葱花。",
+ "steps": [
+  {
+   "step": 1,
+   "thought": "使用者想知道2人份的麻婆豆腐需要多少材料，我需要查一下食譜並換算份量。",
+   "decision": null,
+   "options": null,
+   "raw": " 使用者想知道2人份的麻婆豆腐需要多少材料，我需要查一下食譜並換算份量。\nAction: plan_recipe\nAction Input: {\"recipe\": \"麻婆豆腐\", \"servings\": 2}",
+   "gen_sec": 3.677,
+   "cached": true,
+   "tool": "plan_recipe",
+   "args": {
+    "recipe": "麻婆豆腐",
+    "servings": 2
+   },
+   "observation": {
+    "id": "r04",
+    "name": "麻婆豆腐",
+    "servings": 2,
+    "time_min": 20,
+    "equipment": [
+     "炒鍋"
+    ],
+    "missing_equipment": [],
+    "ingredients": [
+     {
+      "name": "豆腐",
+      "need": 300.0,
+      "unit": "g",
+      "have": 300,
+      "enough": true
+     },
+     {
+      "name": "豬絞肉",
+      "need": 150.0,
+      "unit": "g",
+      "have": 250,
+      "enough": true
+     },
+     {
+      "name": "蒜頭",
+      "need": 10.0,
+      "unit": "g",
+      "have": 80,
+      "enough": true
+     },
+     {
+      "name": "青蔥",
+      "need": 10.0,
+      "unit": "g",
+      "have": 60,
+      "enough": true
+     },
+     {
+      "name": "辣豆瓣醬",
+      "need": 20.0,
+      "unit": "g",
+      "have": 0,
+      "enough": false
+     },
+     {
+      "name": "醬油",
+      "need": 10.0,
+      "unit": "ml",
+      "have": 500,
+      "enough": true
+     },
+     {
+      "name": "太白粉",
+      "need": 5.0,
+      "unit": "g",
+      "have": 300,
+      "enough": true
+     },
+     {
+      "name": "食用油",
+      "need": 15.0,
+      "unit": "ml",
+      "have": 1000,
+      "enough": true
+     }
+    ],
+    "shopping_list": [
+     {
+      "name": "辣豆瓣醬",
+      "qty": 20.0,
+      "unit": "g"
+     }
+    ],
+    "steps": [
+     "豆腐切丁，汆燙 1 分鐘去豆味。",
+     "熱油炒香蒜末與絞肉至變色。",
+     "加辣豆瓣醬炒出紅油，加水、醬油與豆腐煮 3 分鐘。",
+     "以太白粉水勾芡，撒蔥花。"
+    ],
+    "can_cook_now": false
+   },
+   "tool_sec": 0.0,
+   "error": null
+  },
+  {
+   "step": 2,
+   "thought": "結果顯示麻婆豆腐需要2人份的辣豆瓣醬，其他食材家裡都有，所以我可以告訴使用者。",
+   "decision": null,
+   "options": null,
+   "raw": " 結果顯示麻婆豆腐需要2人份的辣豆瓣醬，其他食材家裡都有，所以我可以告訴使用者。\nFinal Answer: 2人份麻婆豆腐需要辣豆瓣醬20克，其他食材家裡都有。做法：1. 豆腐切丁，汆燙1分钟去豆味。2. 热油炒香蒜末与绞肉至变色。3. 加辣豆瓣酱炒出红油，加水、酱油与豆腐煮3分钟。4. 以太白粉水勾芡，撒葱花。",
+   "gen_sec": 6.141,
+   "cached": true,
+   "final": "2人份麻婆豆腐需要辣豆瓣醬20克，其他食材家裡都有。做法：1. 豆腐切丁，汆燙1分钟去豆味。2. 热油炒香蒜末与绞肉至变色。3. 加辣豆瓣酱炒出红油，加水、酱油与豆腐煮3分钟。4. 以太白粉水勾芡，撒葱花。"
+  }
+ ],
+ "finished": true,
+ "llm_calls": 2,
+ "llm_cached": 2,
+ "gen_sec": 9.82,
+ "llm_wall": 0.0,
+ "tool_sec": 0.0,
+ "wall_sec": 0.0,
+ "format_errors": 0,
+ "tool_errors": 0,
+ "answer_cache_hit": false,
+ "model": "Qwen/Qwen2.5-7B-Instruct",
+ "style": "few_shot"
+}

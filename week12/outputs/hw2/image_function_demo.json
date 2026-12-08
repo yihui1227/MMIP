@@ -1,0 +1,121 @@
+{
+ "enhance_image": {
+  "ok": true,
+  "output": "outputs/hw2/photos/web_vegetable_market_stall_view1_enh.jpg",
+  "operations": [
+   "gamma",
+   "clahe"
+  ],
+  "before": {
+   "brightness": 86.0,
+   "contrast": 46.0,
+   "color_cast": 5.1,
+   "sharpness": 382.7
+  },
+  "after": {
+   "brightness": 124.5,
+   "contrast": 58.3,
+   "color_cast": 6.0,
+   "sharpness": 1105.8
+  }
+ },
+ "stitch_images": {
+  "ok": true,
+  "output": "outputs/hw2/photos/panorama_162f4a89.jpg",
+  "mode": "PANORAMA",
+  "size": [
+   981,
+   722
+  ],
+  "n_inputs": 3,
+  "n_used": 3,
+  "input_sizes": [
+   [
+    427,
+    705
+   ],
+   [
+    427,
+    705
+   ],
+   [
+    427,
+    705
+   ]
+  ],
+  "pairwise_orb_matches": [
+   190,
+   262
+  ],
+  "cache": "hit"
+ },
+ "detect_ingredients": {
+  "ok": true,
+  "image": "outputs/hw2/photos/panorama_162f4a89.jpg",
+  "annotated": "outputs/hw2/photos/panorama_162f4a89_det.jpg",
+  "n_detections": 40,
+  "counts": {
+   "馬鈴薯": 16,
+   "高麗菜": 6,
+   "花椰菜": 6,
+   "紅蘿蔔": 6,
+   "青蔥": 2,
+   "番茄": 2,
+   "薑": 1,
+   "洋蔥": 1
+  },
+  "top_detections": [
+   {
+    "zh": "馬鈴薯",
+    "score": 0.537
+   },
+   {
+    "zh": "青蔥",
+    "score": 0.506
+   },
+   {
+    "zh": "馬鈴薯",
+    "score": 0.479
+   },
+   {
+    "zh": "高麗菜",
+    "score": 0.472
+   },
+   {
+    "zh": "高麗菜",
+    "score": 0.46
+   },
+   {
+    "zh": "青蔥",
+    "score": 0.448
+   },
+   {
+    "zh": "花椰菜",
+    "score": 0.442
+   },
+   {
+    "zh": "紅蘿蔔",
+    "score": 0.441
+   },
+   {
+    "zh": "馬鈴薯",
+    "score": 0.439
+   },
+   {
+    "zh": "高麗菜",
+    "score": 0.435
+   }
+  ],
+  "added_to_inventory": [
+   "馬鈴薯 2880g",
+   "高麗菜 4800g",
+   "花椰菜 1800g",
+   "紅蘿蔔 900g",
+   "青蔥 60g",
+   "番茄 300g",
+   "薑 50g",
+   "洋蔥 200g"
+  ],
+  "cache": "hit"
+ }
+}

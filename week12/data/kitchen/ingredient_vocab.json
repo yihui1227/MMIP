@@ -1,0 +1,27 @@
+{
+  "note": "影像偵測（OWLv2 開放詞彙）用的英文提示詞 → 中文食材名稱；typical_g 為偵測到 1 個物件時估計的重量。",
+  "vocab": [
+    {"en": "egg",            "zh": "雞蛋",   "typical_g": 1, "unit": "顆"},
+    {"en": "tomato",         "zh": "番茄",   "typical_g": 150},
+    {"en": "cabbage",        "zh": "高麗菜", "typical_g": 800},
+    {"en": "spinach",        "zh": "菠菜",   "typical_g": 200},
+    {"en": "green onion",    "zh": "青蔥",   "typical_g": 30},
+    {"en": "carrot",         "zh": "紅蘿蔔", "typical_g": 150},
+    {"en": "onion",          "zh": "洋蔥",   "typical_g": 200},
+    {"en": "garlic",         "zh": "蒜頭",   "typical_g": 40},
+    {"en": "ginger",         "zh": "薑",     "typical_g": 50},
+    {"en": "potato",         "zh": "馬鈴薯", "typical_g": 180},
+    {"en": "broccoli",       "zh": "花椰菜", "typical_g": 300},
+    {"en": "mushroom",       "zh": "香菇",   "typical_g": 20},
+    {"en": "bell pepper",    "zh": "甜椒",   "typical_g": 150},
+    {"en": "lemon",          "zh": "檸檬",   "typical_g": 100},
+    {"en": "banana",         "zh": "香蕉",   "typical_g": 120},
+    {"en": "tofu",           "zh": "豆腐",   "typical_g": 300},
+    {"en": "raw meat",       "zh": "豬絞肉", "typical_g": 250},
+    {"en": "chicken breast", "zh": "雞胸肉", "typical_g": 250},
+    {"en": "salmon fillet",  "zh": "鮭魚",   "typical_g": 200},
+    {"en": "bread",          "zh": "吐司",   "typical_g": 300},
+    {"en": "milk carton",    "zh": "牛奶",   "typical_g": 900},
+    {"en": "cheese",         "zh": "起司絲", "typical_g": 150}
+  ]
+}

@@ -1,0 +1,19 @@
+﻿LLM,Prompt,任務,完成,工具召回率,答案正確,步數,工具呼叫,格式錯誤,工具錯誤,生成秒數,呼叫順序
+A: Qwen2.5-7B-Instruct,zero_shot,T1,True,0.75,True,4,3,0,0,31.16,get_inventory → search_recipes → plan_recipe
+A: Qwen2.5-7B-Instruct,zero_shot,T2,True,1.0,True,4,3,0,0,29.71,search_recipes → plan_recipe → calc_nutrition
+A: Qwen2.5-7B-Instruct,zero_shot,T3,True,1.0,False,5,4,0,0,40.45,get_inventory → search_recipes → plan_recipe → calc_nutrition
+A: Qwen2.5-7B-Instruct,few_shot,T1,True,0.75,True,4,3,0,0,22.09,get_inventory → search_recipes → plan_recipe
+A: Qwen2.5-7B-Instruct,few_shot,T2,True,1.0,False,4,3,0,0,31.74,search_recipes → plan_recipe → calc_nutrition
+A: Qwen2.5-7B-Instruct,few_shot,T3,True,1.0,False,5,4,0,0,36.91,get_inventory → search_recipes → calc_nutrition → plan_recipe
+A: Qwen2.5-7B-Instruct,plan_rules,T1,True,0.5,True,3,2,0,0,23.7,search_recipes → plan_recipe
+A: Qwen2.5-7B-Instruct,plan_rules,T2,True,1.0,True,4,3,0,0,30.12,search_recipes → plan_recipe → calc_nutrition
+A: Qwen2.5-7B-Instruct,plan_rules,T3,True,1.0,True,6,4,1,0,28.08,get_inventory → search_recipes → plan_recipe → calc_nutrition
+B: Phi-4-mini-instruct,zero_shot,T1,True,1.0,True,5,4,0,0,38.15,get_inventory → get_equipment → search_recipes → plan_recipe
+B: Phi-4-mini-instruct,zero_shot,T2,False,1.0,True,11,10,0,1,78.73,get_inventory → get_equipment → get_equipment → calc_nutrition → get_inventory → plan_recipe → calc_nutrition → plan_recipe → calc_nutrition → plan_recipe
+B: Phi-4-mini-instruct,zero_shot,T3,True,1.0,True,4,3,0,0,26.95,get_inventory → search_recipes → calc_nutrition
+B: Phi-4-mini-instruct,few_shot,T1,True,1.0,False,5,4,0,0,33.22,get_inventory → get_equipment → search_recipes → plan_recipe
+B: Phi-4-mini-instruct,few_shot,T2,True,1.0,False,4,3,0,0,22.72,search_recipes → plan_recipe → calc_nutrition
+B: Phi-4-mini-instruct,few_shot,T3,True,1.0,True,4,3,0,0,23.44,get_inventory → search_recipes → calc_nutrition
+B: Phi-4-mini-instruct,plan_rules,T1,False,0.75,False,11,10,0,1,113.27,get_inventory → get_equipment → get_equipment → search_recipes → search_recipes → search_recipes → search_recipes → search_recipes → search_recipes → search_recipes
+B: Phi-4-mini-instruct,plan_rules,T2,False,0.5,False,11,10,0,2,56.18,get_inventory → get_equipment → search_recipes → calc_nutrition → calc_nutrition → search_recipes → search_recipes → search_recipes → search_recipes → search_recipes
+B: Phi-4-mini-instruct,plan_rules,T3,True,1.0,True,5,4,0,0,31.49,get_inventory → get_equipment → search_recipes → calc_nutrition

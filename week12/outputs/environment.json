@@ -1,0 +1,20 @@
+{
+  "python": "3.11.18",
+  "torch": "2.14.1+cu126",
+  "transformers": "5.22.2",
+  "opencv": "5.1.0",
+  "cuda": "12.6",
+  "gpu": "NVIDIA GeForce RTX 3060",
+  "photo_source": "web",
+  "use_mic": false,
+  "config": {
+    "llm_a": "Qwen/Qwen2.5-7B-Instruct",
+    "llm_a_4bit": true,
+    "llm_b": "microsoft/Phi-4-mini-instruct",
+    "detector": "google/owlv2-base-patch16-ensemble",
+    "t2i": "stabilityai/sd-turbo",
+    "asr": "openai/whisper-small",
+    "tts_voice": "zh-TW-HsiaoChenNeural",
+    "user_voice": "zh-TW-YunJheNeural"
+  }
+}

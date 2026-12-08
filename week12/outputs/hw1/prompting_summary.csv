@@ -1,0 +1,7 @@
+﻿LLM,Prompt,成功率,工具召回率,平均步數,格式錯誤,工具錯誤,平均生成秒數
+A: Qwen2.5-7B-Instruct,zero_shot,0.67,0.92,4.33,0,0,33.77
+A: Qwen2.5-7B-Instruct,few_shot,0.33,0.92,4.33,0,0,30.25
+A: Qwen2.5-7B-Instruct,plan_rules,1.0,0.83,4.33,1,0,27.3
+B: Phi-4-mini-instruct,zero_shot,0.67,1.0,6.67,0,1,47.94
+B: Phi-4-mini-instruct,few_shot,0.33,1.0,4.33,0,0,26.46
+B: Phi-4-mini-instruct,plan_rules,0.33,0.75,9.0,0,3,66.98

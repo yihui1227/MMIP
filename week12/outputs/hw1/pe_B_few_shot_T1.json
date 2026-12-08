@@ -1,0 +1,535 @@
+{
+ "question": "請根據我家現有的食材與廚房器材，推薦一道 30 分鐘內能完成的 2 人份晚餐，並列出做法與還缺少的材料。",
+ "answer": "你需要買辣豆瓣醬 20g，並調整豆腐和豬絞肉的份量。做法如下：1. 豆腐切丁，汆燙 1 分鐘去豆味。2. 熱油炒香蒜末與絞肉至變色。3. 加辣豆瓣醬炒出紅油，加水、醬油與豆腐煮 3 分鐘。4. 使用太白粉水勾芡，撒蔥花。這道菜需要20分鐘完成，使用的器材是炒鍋。",
+ "steps": [
+  {
+   "step": 1,
+   "thought": "我需要查詢家中食材庫存和廚房器材，然後尋找符合條件的食譜。",
+   "decision": null,
+   "options": null,
+   "raw": " 我需要查詢家中食材庫存和廚房器材，然後尋找符合條件的食譜。\n\nAction: get_inventory\nAction Input: {\"location\": \"全部\"}",
+   "gen_sec": 3.586,
+   "cached": true,
+   "tool": "get_inventory",
+   "args": {
+    "location": "全部"
+   },
+   "observation": {
+    "today": "2026-12-08",
+    "location": "全部",
+    "expiring_within_days": null,
+    "count": 24,
+    "items": [
+     {
+      "name": "白飯",
+      "qty": 400,
+      "unit": "g",
+      "location": "冷藏",
+      "expires": "2026-12-09",
+      "days_left": 1
+     },
+     {
+      "name": "菠菜",
+      "qty": 200,
+      "unit": "g",
+      "location": "冷藏",
+      "expires": "2026-12-09",
+      "days_left": 1
+     },
+     {
+      "name": "豬絞肉",
+      "qty": 250,
+      "unit": "g",
+      "location": "冷藏",
+      "expires": "2026-12-09",
+      "days_left": 1
+     },
+     {
+      "name": "番茄",
+      "qty": 400,
+      "unit": "g",
+      "location": "冷藏",
+      "expires": "2026-12-10",
+      "days_left": 2
+     },
+     {
+      "name": "豆腐",
+      "qty": 300,
+      "unit": "g",
+      "location": "冷藏",
+      "expires": "2026-12-10",
+      "days_left": 2
+     },
+     {
+      "name": "牛奶",
+      "qty": 500,
+      "unit": "ml",
+      "location": "冷藏",
+      "expires": "2026-12-11",
+      "days_left": 3
+     },
+     {
+      "name": "青蔥",
+      "qty": 60,
+      "unit": "g",
+      "location": "冷藏",
+      "expires": "2026-12-11",
+      "days_left": 3
+     },
+     {
+      "name": "高麗菜",
+      "qty": 600,
+      "unit": "g",
+      "location": "冷藏",
+      "expires": "2026-12-13",
+      "days_left": 5
+     },
+     {
+      "name": "雞蛋",
+      "qty": 6,
+      "unit": "顆",
+      "location": "冷藏",
+      "expires": "2026-12-18",
+      "days_left": 10
+     },
+     {
+      "name": "紅蘿蔔",
+      "qty": 200,
+      "unit": "g",
+      "location": "冷藏",
+      "expires": "2026-12-20",
+      "days_left": 12
+     },
+     {
+      "name": "洋蔥",
+      "qty": 300,
+      "unit": "g",
+      "location": "常溫",
+      "expires": "2026-12-28",
+      "days_left": 20
+     },
+     {
+      "name": "馬鈴薯",
+      "qty": 400,
+      "unit": "g",
+      "location": "常溫",
+      "expires": "2026-12-30",
+      "days_left": 22
+     },
+     {
+      "name": "蒜頭",
+      "qty": 80,
+      "unit": "g",
+      "location": "常溫",
+      "expires": "2027-01-10",
+      "days_left": 33
+     },
+     {
+      "name": "雞胸肉",
+      "qty": 300,
+      "unit": "g",
+      "location": "冷凍",
+      "expires": "2027-01-15",
+      "days_left": 38
+     },
+     {
+      "name": "番茄醬",
+      "qty": 200,
+      "unit": "g",
+      "location": "調味料",
+      "expires": "2027-03-31",
+      "days_left": 113
+     },
+     {
+      "name": "乾麵條",
+      "qty": 300,
+      "unit": "g",
+      "location": "常溫",
+      "expires": "2027-06-30",
+      "days_left": 204
+     },
+     {
+      "name": "醬油",
+      "qty": 500,
+      "unit": "ml",
+      "location": "調味料",
+      "expires": "2027-08-31",
+      "days_left": 266
+     },
+     {
+      "name": "食用油",
+      "qty": 1000,
+      "unit": "ml",
+      "location": "調味料",
+      "expires": "2027-08-31",
+      "days_left": 266
+     },
+     {
+      "name": "香油",
+      "qty": 200,
+      "unit": "ml",
+      "location": "調味料",
+      "expires": "2027-08-31",
+      "days_left": 266
+     },
+     {
+      "name": "太白粉",
+      "qty": 300,
+      "unit": "g",
+      "location": "調味料",
+      "expires": "2027-12-31",
+      "days_left": 388
+     },
+     {
+      "name": "黑胡椒",
+      "qty": 50,
+      "unit": "g",
+      "location": "調味料",
+      "expires": "2027-12-31",
+      "days_left": 388
+     },
+     {
+      "name": "米酒",
+      "qty": 300,
+      "unit": "ml",
+      "location": "調味料",
+      "expires": "2028-12-31",
+      "days_left": 754
+     },
+     {
+      "name": "糖",
+      "qty": 500,
+      "unit": "g",
+      "location": "調味料",
+      "expires": "2028-12-31",
+      "days_left": 754
+     },
+     {
+      "name": "鹽",
+      "qty": 500,
+      "unit": "g",
+      "location": "調味料",
+      "expires": "2028-12-31",
+      "days_left": 754
+     }
+    ]
+   },
+   "tool_sec": 0.0,
+   "error": null
+  },
+  {
+   "step": 2,
+   "thought": "我需要查詢廚房的可用器材，並尋找符合條件的食譜。",
+   "decision": null,
+   "options": null,
+   "raw": " 我需要查詢廚房的可用器材，並尋找符合條件的食譜。\n\nAction: get_equipment\nAction Input: {\"check\": [\"烤箱\", \"煮飯器\", \"煮豆腐器\", \"搅拌機\"]}\n",
+   "gen_sec": 4.671,
+   "cached": true,
+   "tool": "get_equipment",
+   "args": {
+    "check": [
+     "烤箱",
+     "煮飯器",
+     "煮豆腐器",
+     "搅拌機"
+    ]
+   },
+   "observation": {
+    "available": [
+     "炒鍋（電磁爐用，28cm）",
+     "平底鍋（不沾鍋，24cm）",
+     "湯鍋（3 公升）",
+     "電鍋（大同 6 人份）",
+     "微波爐（800W）",
+     "氣炸鍋（4 公升）",
+     "刀具砧板（主廚刀 + 砧板）"
+    ],
+    "unavailable": [
+     "烤箱",
+     "果汁機",
+     "蒸烤爐"
+    ],
+    "check": {
+     "烤箱": false,
+     "煮飯器": false,
+     "煮豆腐器": false,
+     "搅拌機": false
+    }
+   },
+   "tool_sec": 0.0,
+   "error": null
+  },
+  {
+   "step": 3,
+   "thought": "我家有炒鍋、平底鍋、湯鍋、電鍋、微波爐、氣炸鍋和刀具砧板，但沒有烤箱、煮飯器、煮豆腐器和搅拌機。這些器材可能會影響我們能做的菜肴。現在，我需要查找符合條件的食譜。",
+   "decision": null,
+   "options": null,
+   "raw": " 我家有炒鍋、平底鍋、湯鍋、電鍋、微波爐、氣炸鍋和刀具砧板，但沒有烤箱、煮飯器、煮豆腐器和搅拌機。這些器材可能會影響我們能做的菜肴。現在，我需要查找符合條件的食譜。\n\nAction: search_recipes\nAction Input: {\"ingredients\": [\"菠菜\", \"豬絞肉\", \"番茄\", \"豆腐\", \"牛奶\", \"青蔥\", \"高麗菜\", \"雞蛋\", \"洋蔥\", \"馬鈴薯\", \"蒜頭\", \"雞胸肉\", \"番茄醬\", \"乾麵條\", \"醬油\", \"食用油\", \"香油\", \"太白粉\", \"黑胡椒\"], \"max_time\": 30, \"prefer_expiring\": true, \"top_k\": 5}\n",
+   "gen_sec": 10.07,
+   "cached": true,
+   "tool": "search_recipes",
+   "args": {
+    "ingredients": [
+     "菠菜",
+     "豬絞肉",
+     "番茄",
+     "豆腐",
+     "牛奶",
+     "青蔥",
+     "高麗菜",
+     "雞蛋",
+     "洋蔥",
+     "馬鈴薯",
+     "蒜頭",
+     "雞胸肉",
+     "番茄醬",
+     "乾麵條",
+     "醬油",
+     "食用油",
+     "香油",
+     "太白粉",
+     "黑胡椒"
+    ],
+    "max_time": 30,
+    "prefer_expiring": true,
+    "top_k": 5
+   },
+   "observation": {
+    "query": {
+     "ingredients": [
+      "菠菜",
+      "豬絞肉",
+      "番茄",
+      "豆腐",
+      "牛奶",
+      "青蔥",
+      "高麗菜",
+      "雞蛋",
+      "洋蔥",
+      "馬鈴薯",
+      "蒜頭",
+      "雞胸肉",
+      "番茄醬",
+      "乾麵條",
+      "醬油",
+      "食用油",
+      "香油",
+      "太白粉",
+      "黑胡椒"
+     ],
+     "max_time": 30,
+     "prefer_expiring": true
+    },
+    "count": 21,
+    "results": [
+     {
+      "id": "r04",
+      "name": "麻婆豆腐",
+      "time_min": 20,
+      "equipment": [
+       "炒鍋"
+      ],
+      "coverage": 1.0,
+      "missing_ingredients": [],
+      "uses_expiring": [
+       "豆腐",
+       "豬絞肉",
+       "青蔥"
+      ],
+      "score": 1.86,
+      "missing_seasonings": [
+       "辣豆瓣醬"
+      ]
+     },
+     {
+      "id": "r19",
+      "name": "番茄豆腐湯",
+      "time_min": 15,
+      "equipment": [
+       "湯鍋"
+      ],
+      "coverage": 1.0,
+      "missing_ingredients": [],
+      "uses_expiring": [
+       "豆腐",
+       "番茄",
+       "青蔥"
+      ],
+      "score": 1.83
+     },
+     {
+      "id": "r11",
+      "name": "番茄肉醬麵",
+      "time_min": 30,
+      "equipment": [
+       "湯鍋",
+       "平底鍋"
+      ],
+      "coverage": 1.0,
+      "missing_ingredients": [],
+      "uses_expiring": [
+       "豬絞肉",
+       "番茄"
+      ],
+      "score": 1.63
+     },
+     {
+      "id": "r01",
+      "name": "番茄炒蛋",
+      "time_min": 15,
+      "equipment": [
+       "炒鍋"
+      ],
+      "coverage": 1.0,
+      "missing_ingredients": [],
+      "uses_expiring": [
+       "番茄",
+       "青蔥"
+      ],
+      "score": 1.58
+     },
+     {
+      "id": "r08",
+      "name": "番茄蛋花湯",
+      "time_min": 15,
+      "equipment": [
+       "湯鍋"
+      ],
+      "coverage": 1.0,
+      "missing_ingredients": [],
+      "uses_expiring": [
+       "番茄",
+       "青蔥"
+      ],
+      "score": 1.58
+     }
+    ],
+    "excluded_by_equipment": [
+     "香蕉牛奶（缺果汁機）"
+    ]
+   },
+   "tool_sec": 0.0,
+   "error": null
+  },
+  {
+   "step": 4,
+   "thought": "我有一個符合條件的菜肴 \"麻婆豆腐\"，需要20分鐘完成，使用的器材是炒鍋，並且使用了到期的食材。這個菜肴符合我們的要求。",
+   "decision": null,
+   "options": null,
+   "raw": " 我有一個符合條件的菜肴 \"麻婆豆腐\"，需要20分鐘完成，使用的器材是炒鍋，並且使用了到期的食材。這個菜肴符合我們的要求。\n\nAction: plan_recipe\nAction Input: {\"recipe\": \"麻婆豆腐\", \"servings\": 2}\n",
+   "gen_sec": 5.655,
+   "cached": true,
+   "tool": "plan_recipe",
+   "args": {
+    "recipe": "麻婆豆腐",
+    "servings": 2
+   },
+   "observation": {
+    "id": "r04",
+    "name": "麻婆豆腐",
+    "servings": 2,
+    "time_min": 20,
+    "equipment": [
+     "炒鍋"
+    ],
+    "missing_equipment": [],
+    "ingredients": [
+     {
+      "name": "豆腐",
+      "need": 300.0,
+      "unit": "g",
+      "have": 300,
+      "enough": true
+     },
+     {
+      "name": "豬絞肉",
+      "need": 150.0,
+      "unit": "g",
+      "have": 250,
+      "enough": true
+     },
+     {
+      "name": "蒜頭",
+      "need": 10.0,
+      "unit": "g",
+      "have": 80,
+      "enough": true
+     },
+     {
+      "name": "青蔥",
+      "need": 10.0,
+      "unit": "g",
+      "have": 60,
+      "enough": true
+     },
+     {
+      "name": "辣豆瓣醬",
+      "need": 20.0,
+      "unit": "g",
+      "have": 0,
+      "enough": false
+     },
+     {
+      "name": "醬油",
+      "need": 10.0,
+      "unit": "ml",
+      "have": 500,
+      "enough": true
+     },
+     {
+      "name": "太白粉",
+      "need": 5.0,
+      "unit": "g",
+      "have": 300,
+      "enough": true
+     },
+     {
+      "name": "食用油",
+      "need": 15.0,
+      "unit": "ml",
+      "have": 1000,
+      "enough": true
+     }
+    ],
+    "shopping_list": [
+     {
+      "name": "辣豆瓣醬",
+      "qty": 20.0,
+      "unit": "g"
+     }
+    ],
+    "steps": [
+     "豆腐切丁，汆燙 1 分鐘去豆味。",
+     "熱油炒香蒜末與絞肉至變色。",
+     "加辣豆瓣醬炒出紅油，加水、醬油與豆腐煮 3 分鐘。",
+     "以太白粉水勾芡，撒蔥花。"
+    ],
+    "can_cook_now": false
+   },
+   "tool_sec": 0.0,
+   "error": null
+  },
+  {
+   "step": 5,
+   "thought": "我需要辣豆瓣醬才能做完這道菜，並且我們還需要調整食材的份量。",
+   "decision": null,
+   "options": null,
+   "raw": " 我需要辣豆瓣醬才能做完這道菜，並且我們還需要調整食材的份量。\n\nFinal Answer: 你需要買辣豆瓣醬 20g，並調整豆腐和豬絞肉的份量。做法如下：1. 豆腐切丁，汆燙 1 分鐘去豆味。2. 熱油炒香蒜末與絞肉至變色。3. 加辣豆瓣醬炒出紅油，加水、醬油與豆腐煮 3 分鐘。4. 使用太白粉水勾芡，撒蔥花。這道菜需要20分鐘完成，使用的器材是炒鍋。",
+   "gen_sec": 9.233,
+   "cached": true,
+   "final": "你需要買辣豆瓣醬 20g，並調整豆腐和豬絞肉的份量。做法如下：1. 豆腐切丁，汆燙 1 分鐘去豆味。2. 熱油炒香蒜末與絞肉至變色。3. 加辣豆瓣醬炒出紅油，加水、醬油與豆腐煮 3 分鐘。4. 使用太白粉水勾芡，撒蔥花。這道菜需要20分鐘完成，使用的器材是炒鍋。"
+  }
+ ],
+ "finished": true,
+ "llm_calls": 5,
+ "llm_cached": 5,
+ "gen_sec": 33.22,
+ "llm_wall": 0.0,
+ "tool_sec": 0.0,
+ "wall_sec": 0.0,
+ "format_errors": 0,
+ "tool_errors": 0,
+ "answer_cache_hit": false,
+ "model": "microsoft/Phi-4-mini-instruct",
+ "style": "few_shot"
+}

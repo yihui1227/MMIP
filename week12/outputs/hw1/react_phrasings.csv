@@ -1,0 +1,7 @@
+﻿任務,問法,完成,工具召回率,答案正確,步數,工具呼叫,格式錯誤,工具錯誤,生成秒數,呼叫順序
+T1,A,True,0.75,True,4,3,0,0,22.09,get_inventory → search_recipes → plan_recipe
+T1,B,True,0.75,True,4,3,0,0,34.06,get_inventory → search_recipes → plan_recipe
+T2,A,True,1.0,False,4,3,0,0,31.74,search_recipes → plan_recipe → calc_nutrition
+T2,B,True,1.0,True,4,3,0,0,27.19,search_recipes → plan_recipe → calc_nutrition
+T3,A,True,1.0,False,5,4,0,0,36.91,get_inventory → search_recipes → calc_nutrition → plan_recipe
+T3,B,True,0.67,True,4,3,0,0,20.43,get_inventory → search_recipes → plan_recipe

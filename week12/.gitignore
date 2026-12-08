@@ -1,0 +1,19 @@
+__pycache__/
+.ipynb_checkpoints/
+*.py[cod]
+.env
+.env.*
+
+# 3.1.2 複製給 Claude Code 測試用的 Skill（來源在 skills/）
+.claude/
+
+# 執行期快取
+outputs/cache/
+
+# 麥克風錄音（個人聲音，不上傳）
+outputs/hw2/audio/mic_*
+
+# 模型權重
+*.safetensors
+*.bin
+*.pt

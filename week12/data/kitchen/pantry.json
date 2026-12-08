@@ -1,0 +1,30 @@
+{
+  "today": "2026-12-08",
+  "note": "自訂家中庫存（數量單位：g / ml / 顆）。today 固定，讓到期天數計算可重現。",
+  "items": [
+    {"name": "雞蛋",   "qty": 6,    "unit": "顆", "location": "冷藏", "expires": "2026-12-18"},
+    {"name": "番茄",   "qty": 400,  "unit": "g",  "location": "冷藏", "expires": "2026-12-10"},
+    {"name": "高麗菜", "qty": 600,  "unit": "g",  "location": "冷藏", "expires": "2026-12-13"},
+    {"name": "菠菜",   "qty": 200,  "unit": "g",  "location": "冷藏", "expires": "2026-12-09"},
+    {"name": "青蔥",   "qty": 60,   "unit": "g",  "location": "冷藏", "expires": "2026-12-11"},
+    {"name": "紅蘿蔔", "qty": 200,  "unit": "g",  "location": "冷藏", "expires": "2026-12-20"},
+    {"name": "豆腐",   "qty": 300,  "unit": "g",  "location": "冷藏", "expires": "2026-12-10"},
+    {"name": "豬絞肉", "qty": 250,  "unit": "g",  "location": "冷藏", "expires": "2026-12-09"},
+    {"name": "白飯",   "qty": 400,  "unit": "g",  "location": "冷藏", "expires": "2026-12-09"},
+    {"name": "牛奶",   "qty": 500,  "unit": "ml", "location": "冷藏", "expires": "2026-12-11"},
+    {"name": "雞胸肉", "qty": 300,  "unit": "g",  "location": "冷凍", "expires": "2027-01-15"},
+    {"name": "洋蔥",   "qty": 300,  "unit": "g",  "location": "常溫", "expires": "2026-12-28"},
+    {"name": "蒜頭",   "qty": 80,   "unit": "g",  "location": "常溫", "expires": "2027-01-10"},
+    {"name": "馬鈴薯", "qty": 400,  "unit": "g",  "location": "常溫", "expires": "2026-12-30"},
+    {"name": "乾麵條", "qty": 300,  "unit": "g",  "location": "常溫", "expires": "2027-06-30"},
+    {"name": "鹽",     "qty": 500,  "unit": "g",  "location": "調味料", "expires": "2028-12-31"},
+    {"name": "糖",     "qty": 500,  "unit": "g",  "location": "調味料", "expires": "2028-12-31"},
+    {"name": "醬油",   "qty": 500,  "unit": "ml", "location": "調味料", "expires": "2027-08-31"},
+    {"name": "食用油", "qty": 1000, "unit": "ml", "location": "調味料", "expires": "2027-08-31"},
+    {"name": "香油",   "qty": 200,  "unit": "ml", "location": "調味料", "expires": "2027-08-31"},
+    {"name": "黑胡椒", "qty": 50,   "unit": "g",  "location": "調味料", "expires": "2027-12-31"},
+    {"name": "太白粉", "qty": 300,  "unit": "g",  "location": "調味料", "expires": "2027-12-31"},
+    {"name": "米酒",   "qty": 300,  "unit": "ml", "location": "調味料", "expires": "2028-12-31"},
+    {"name": "番茄醬", "qty": 200,  "unit": "g",  "location": "調味料", "expires": "2027-03-31"}
+  ]
+}

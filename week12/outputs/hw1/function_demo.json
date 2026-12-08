@@ -1,0 +1,259 @@
+{
+ "get_inventory": {
+  "today": "2026-12-08",
+  "location": "冷藏",
+  "expiring_within_days": 3,
+  "count": 7,
+  "items": [
+   {
+    "name": "白飯",
+    "qty": 400,
+    "unit": "g",
+    "location": "冷藏",
+    "expires": "2026-12-09",
+    "days_left": 1
+   },
+   {
+    "name": "菠菜",
+    "qty": 200,
+    "unit": "g",
+    "location": "冷藏",
+    "expires": "2026-12-09",
+    "days_left": 1
+   },
+   {
+    "name": "豬絞肉",
+    "qty": 250,
+    "unit": "g",
+    "location": "冷藏",
+    "expires": "2026-12-09",
+    "days_left": 1
+   },
+   {
+    "name": "番茄",
+    "qty": 400,
+    "unit": "g",
+    "location": "冷藏",
+    "expires": "2026-12-10",
+    "days_left": 2
+   },
+   {
+    "name": "豆腐",
+    "qty": 300,
+    "unit": "g",
+    "location": "冷藏",
+    "expires": "2026-12-10",
+    "days_left": 2
+   },
+   {
+    "name": "牛奶",
+    "qty": 500,
+    "unit": "ml",
+    "location": "冷藏",
+    "expires": "2026-12-11",
+    "days_left": 3
+   },
+   {
+    "name": "青蔥",
+    "qty": 60,
+    "unit": "g",
+    "location": "冷藏",
+    "expires": "2026-12-11",
+    "days_left": 3
+   }
+  ]
+ },
+ "get_equipment": {
+  "available": [
+   "炒鍋（電磁爐用，28cm）",
+   "平底鍋（不沾鍋，24cm）",
+   "湯鍋（3 公升）",
+   "電鍋（大同 6 人份）",
+   "微波爐（800W）",
+   "氣炸鍋（4 公升）",
+   "刀具砧板（主廚刀 + 砧板）"
+  ],
+  "unavailable": [
+   "烤箱",
+   "果汁機",
+   "蒸烤爐"
+  ],
+  "check": {
+   "烤箱": false,
+   "氣炸鍋": true
+  }
+ },
+ "search_recipes": {
+  "query": {
+   "ingredients": [
+    "番茄"
+   ],
+   "max_time": 20,
+   "prefer_expiring": true
+  },
+  "count": 15,
+  "results": [
+   {
+    "id": "r19",
+    "name": "番茄豆腐湯",
+    "time_min": 15,
+    "equipment": [
+     "湯鍋"
+    ],
+    "coverage": 1.0,
+    "missing_ingredients": [],
+    "uses_expiring": [
+     "豆腐",
+     "番茄",
+     "青蔥"
+    ],
+    "score": 2.25
+   },
+   {
+    "id": "r01",
+    "name": "番茄炒蛋",
+    "time_min": 15,
+    "equipment": [
+     "炒鍋"
+    ],
+    "coverage": 1.0,
+    "missing_ingredients": [],
+    "uses_expiring": [
+     "番茄",
+     "青蔥"
+    ],
+    "score": 2.0
+   },
+   {
+    "id": "r08",
+    "name": "番茄蛋花湯",
+    "time_min": 15,
+    "equipment": [
+     "湯鍋"
+    ],
+    "coverage": 1.0,
+    "missing_ingredients": [],
+    "uses_expiring": [
+     "番茄",
+     "青蔥"
+    ],
+    "score": 2.0
+   }
+  ],
+  "excluded_by_equipment": [
+   "香蕉牛奶（缺果汁機）"
+  ]
+ },
+ "plan_recipe": {
+  "id": "r14",
+  "name": "親子丼",
+  "servings": 3,
+  "time_min": 25,
+  "equipment": [
+   "平底鍋"
+  ],
+  "missing_equipment": [],
+  "ingredients": [
+   {
+    "name": "雞胸肉",
+    "need": 375.0,
+    "unit": "g",
+    "have": 300,
+    "enough": false
+   },
+   {
+    "name": "雞蛋",
+    "need": 4.5,
+    "unit": "顆",
+    "have": 6,
+    "enough": true
+   },
+   {
+    "name": "洋蔥",
+    "need": 225.0,
+    "unit": "g",
+    "have": 300,
+    "enough": true
+   },
+   {
+    "name": "白飯",
+    "need": 600.0,
+    "unit": "g",
+    "have": 400,
+    "enough": false
+   },
+   {
+    "name": "醬油",
+    "need": 45.0,
+    "unit": "ml",
+    "have": 500,
+    "enough": true
+   },
+   {
+    "name": "糖",
+    "need": 15.0,
+    "unit": "g",
+    "have": 500,
+    "enough": true
+   },
+   {
+    "name": "米酒",
+    "need": 22.5,
+    "unit": "ml",
+    "have": 300,
+    "enough": true
+   }
+  ],
+  "shopping_list": [
+   {
+    "name": "雞胸肉",
+    "qty": 75.0,
+    "unit": "g"
+   },
+   {
+    "name": "白飯",
+    "qty": 200.0,
+    "unit": "g"
+   }
+  ],
+  "steps": [
+   "雞肉切小塊，洋蔥切絲。",
+   "醬油、糖、米酒加 100ml 水煮滾，放入洋蔥與雞肉煮 6 分鐘。",
+   "淋入蛋液，蓋鍋燜 1 分鐘至半熟。",
+   "連湯汁鋪在白飯上。"
+  ],
+  "can_cook_now": false
+ },
+ "calc_nutrition": {
+  "id": "r01",
+  "name": "番茄炒蛋",
+  "servings": 2,
+  "total": {
+   "kcal": 541,
+   "protein_g": 30.8,
+   "fat_g": 36.5,
+   "carb_g": 22.9
+  },
+  "per_serving": {
+   "kcal": 270,
+   "protein_g": 15.4,
+   "fat_g": 18.3,
+   "carb_g": 11.4
+  },
+  "top_kcal_sources": [
+   {
+    "name": "雞蛋",
+    "kcal": 315
+   },
+   {
+    "name": "食用油",
+    "kcal": 133
+   },
+   {
+    "name": "番茄",
+    "kcal": 54
+   }
+  ],
+  "unknown_ingredients": []
+ }
+}
