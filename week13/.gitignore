@@ -1,0 +1,17 @@
+__pycache__/
+.ipynb_checkpoints/
+*.py[cod]
+.env
+.env.*
+
+# 執行期快取與工作區
+outputs/cache/
+outputs/hw3/workspace/
+outputs/hw2/mutants/
+# 由 2.0 依固定種子重新產生
+outputs/hw2/images/
+
+# 模型權重
+*.safetensors
+*.bin
+*.pt

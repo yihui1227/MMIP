@@ -1,0 +1,14 @@
+# conda env create -f environment.yml
+# conda activate MMIP-w13
+# python -m ipykernel install --user --name mmip-w13 --display-name MMIP-w13
+name: MMIP-w13
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - pip
+  - pip:
+      - --extra-index-url https://download.pytorch.org/whl/cu126
+      - torch==2.14.1+cu126
+      - torchvision==0.29.1+cu126
+      - -r requirements.txt
